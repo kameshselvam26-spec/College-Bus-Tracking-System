@@ -1,5 +1,0 @@
-bus_server
-bus_server.exe
-data/*.db
-data/*.db-shm
-data/*.db-wal
